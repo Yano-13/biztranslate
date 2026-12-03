@@ -275,7 +275,7 @@ MIT
 
 ## 作成者
 
-Mio Yano (M.yano@ibm.com)
+Mio Yano
 
 ## 関連リンク
 
